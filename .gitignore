@@ -1,0 +1,5 @@
+*.res
+*.pdb
+*.obj
+test
+test.exe

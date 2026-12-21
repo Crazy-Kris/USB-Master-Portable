@@ -1,3 +1,5 @@
+![USB Master Portable](banner.png)
+
 # USB Master Portable
 
 **Version 0.1** — a portable Windows tool for checking, repairing,
